@@ -92,6 +92,14 @@ pnpm build
 pnpm --filter @price-watch/server start
 ```
 
+바꾸고 싶은 값은 환경 변수로 넣어요.
+
+| 이름 | 하는 일 | 비워 두면 |
+| --- | --- | --- |
+| `PRICE_DB` | 물건과 가격을 담는 파일 | `data/price.db` |
+| `PRICE_PORT` | 서버 포트 | `5710` |
+| `CHROME_PATH` | 화면 시험에 쓸 크롬 실행 파일 | 설치된 크롬 |
+
 - 맥에 로그인할 때 저절로 켜고 하루 한 번 백업하려면 빌드 뒤 `bash ops/install.sh`, 끄려면 `bash ops/uninstall.sh`
 - 아이폰 공유 시트에서 담는 단축어는 [tools/shortcut/README.md](tools/shortcut/README.md)
 
