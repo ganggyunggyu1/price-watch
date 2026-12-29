@@ -1,0 +1,5 @@
+apps/server/test/fixtures/
+dist/
+data/
+work/
+pnpm-lock.yaml

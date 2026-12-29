@@ -1,0 +1,11 @@
+{
+  "name": "@price-watch/core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc src/index.ts --strict --module esnext --moduleResolution bundler --target es2022 --declaration --skipLibCheck --outDir dist"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "exports": "./src/index.ts"
+}

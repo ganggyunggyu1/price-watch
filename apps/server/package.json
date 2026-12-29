@@ -1,0 +1,21 @@
+{
+  "name": "@price-watch/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --outfile=dist/main.js",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "hono": "^4",
+    "@hono/node-server": "^1",
+    "zod": "^4",
+    "@price-watch/core": "workspace:*",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@types/web-push": "^3.6.4"
+  }
+}

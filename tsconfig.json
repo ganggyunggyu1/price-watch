@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "apps/*/src",
+    "apps/*/test",
+    "apps/web/vite.config.ts",
+    "packages/*/src",
+    "packages/*/test",
+    "tools/*/src"
+  ]
+}

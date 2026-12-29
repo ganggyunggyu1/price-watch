@@ -1,0 +1,213 @@
+@import 'tailwindcss';
+:root {
+  --paper: #fafaf9;
+  --ink: #202324;
+  --gray: #585d60;
+  --line: #dcdedc;
+  --accent: #006851;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.025em;
+}
+* {
+  min-width: 0;
+}
+main,
+nav {
+  max-width: 560px;
+  margin: auto;
+}
+main {
+  padding: calc(16px + env(safe-area-inset-top)) 21px calc(96px + env(safe-area-inset-bottom));
+}
+header,
+.row,
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header {
+  padding: 8px 0 16px;
+}
+header,
+article,
+.offer,
+dl {
+  border-bottom: 1px solid var(--line);
+}
+h1,
+h2,
+strong,
+b,
+dd {
+  font-weight: 650;
+}
+h1 {
+  font-size: 25px;
+  letter-spacing: -0.05em;
+}
+h2 {
+  font-size: 17px;
+}
+strong {
+  font-size: clamp(23px, 7.5vw, 30px);
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+article p,
+section,
+dt,
+button,
+header a,
+.back {
+  font-size: 14px;
+}
+.muted,
+dt,
+.back {
+  color: var(--gray);
+  font-size: 13px;
+}
+.hit {
+  color: var(--accent);
+  font-weight: 650;
+}
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom);
+  gap: 0;
+}
+nav a,
+button,
+.solid,
+.buy,
+.back,
+header a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+}
+nav a {
+  width: 50%;
+  color: var(--gray);
+  font-size: 13px;
+  height: 62px;
+  gap: 8px;
+}
+nav svg {
+  width: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+nav [aria-current],
+button[aria-pressed='true'] {
+  font-weight: 700;
+  color: var(--ink);
+  border-top: 2px solid;
+}
+.empty {
+  display: grid;
+  place-items: center;
+  min-height: 55vh;
+}
+.solid,
+.buy {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 6px;
+  padding: 0 16px;
+  height: 50px;
+  font-weight: 600;
+  font-size: 16px;
+}
+.buy {
+  background: var(--accent);
+  height: 44px;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+.empty a {
+  width: 60%;
+}
+.periods {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.periods button {
+  color: var(--gray);
+}
+button[aria-pressed='true'] {
+  border-top: 0;
+  border-bottom: 2px solid;
+}
+dl div:nth-child(2) {
+  text-align: center;
+}
+dl div:last-child {
+  text-align: right;
+}
+dd,
+.offer b {
+  overflow-wrap: anywhere;
+}
+.offer {
+  padding: 12px 0;
+}
+.offer b {
+  margin-left: auto;
+}
+.offer + .row button {
+  margin-top: 6px;
+}
+form,
+label {
+  display: grid;
+  gap: 6px;
+}
+form {
+  margin-top: 18px;
+  gap: 16px;
+}
+label {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 550;
+}
+input,
+select,
+textarea {
+  font: 400 16px/1.4 system-ui;
+  background: var(--paper);
+  border: 1px solid #909492;
+  border-radius: 6px;
+  width: 100%;
+  padding: 11px;
+  min-height: 46px;
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--gray);
+}
+textarea {
+  resize: vertical;
+}
+button:disabled {
+  cursor: default;
+}
